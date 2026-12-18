@@ -1,0 +1,16 @@
+# RoboCasa model-side evaluation hyperparameters.
+#
+# Unlike sim_libero.yaml, this file is standalone: the client loads it directly
+# via OmegaConf.load and reads flat EVALUATION fields without Hydra composition.
+
+EVALUATION:
+  binarize_gripper: true
+
+  # Action inference (null falls back to the inference engine's config default)
+  action_horizon: null
+  num_inference_steps: ${eval_num_inference_steps}
+  sigma_shift: null
+  text_cfg_scale: 1.0
+  negative_prompt: ""
+  rand_device: cpu
+  tiled: false

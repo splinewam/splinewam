@@ -1,0 +1,7 @@
+# LIBERO-plus assets and benchmark files used by simulation/environments/libero_plus.py.
+# Fill in your local LIBERO-plus installation and dataset paths before running evaluation.
+assets: ""
+bddl_files: ""
+benchmark_root: ""
+datasets: ""
+init_states: ""

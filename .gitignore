@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Training, data, checkpoints & evaluation outputs (root-level only)
+/checkpoints/
+/data/
+/runs/
+/outputs/
+/evaluate_results/
+/wandb/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+*.log
+MUJOCO_LOG.TXT
+
+# Environments & IDE
+.env
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+*.swp
